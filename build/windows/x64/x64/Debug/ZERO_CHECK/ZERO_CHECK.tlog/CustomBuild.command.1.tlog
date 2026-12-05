@@ -1,0 +1,10 @@
+^C:\USERS\KOTKO\ONEDRIVE\РАБОЧИЙ СТОЛ\NOTES_APP\BUILD\WINDOWS\X64\CMAKEFILES\8B36265265BB37A4467A6BD21EEFA8A3\GENERATE.STAMP.RULE
+setlocal
+D:\ALL\VS26\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe "-SC:/Users/kotko/OneDrive/Рабочий стол/notes_app/windows" "-BC:/Users/kotko/OneDrive/Рабочий стол/notes_app/build/windows/x64" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/kotko/OneDrive/Рабочий стол/notes_app/build/windows/x64/notes_app.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/kotko/OneDrive/\u0420\u0430\u0431\u043e\u0447\u0438\u0439 \u0441\u0442\u043e\u043b/notes_app/build/windows/x64/cmake_install.cmake",
+		"C:/Users/kotko/OneDrive/\u0420\u0430\u0431\u043e\u0447\u0438\u0439 \u0441\u0442\u043e\u043b/notes_app/build/windows/x64/flutter/cmake_install.cmake",
+		"C:/Users/kotko/OneDrive/\u0420\u0430\u0431\u043e\u0447\u0438\u0439 \u0441\u0442\u043e\u043b/notes_app/build/windows/x64/runner/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

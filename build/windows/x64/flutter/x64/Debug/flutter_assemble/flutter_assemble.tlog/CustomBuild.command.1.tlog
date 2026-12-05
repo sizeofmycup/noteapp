@@ -1,0 +1,28 @@
+^C:\USERS\KOTKO\ONEDRIVE\РАБОЧИЙ СТОЛ\NOTES_APP\BUILD\WINDOWS\X64\CMAKEFILES\0A8BA6278B5C3F9DA275FA7C92147B24\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+D:\ALL\VS26\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -E env FLUTTER_ROOT=D:\ALL\flutter "PROJECT_DIR=C:\Users\kotko\OneDrive\Рабочий стол\notes_app" FLUTTER_ROOT=D:\ALL\flutter "FLUTTER_EPHEMERAL_DIR=C:\Users\kotko\OneDrive\Рабочий стол\notes_app\windows\flutter\ephemeral" "PROJECT_DIR=C:\Users\kotko\OneDrive\Рабочий стол\notes_app" "FLUTTER_TARGET=C:\Users\kotko\OneDrive\Рабочий стол\notes_app\lib\main.dart" DART_DEFINES=RkxVVFRFUl9CVUlMRF9OQU1FPTEuMC4w,RkxVVFRFUl9CVUlMRF9OVU1CRVI9MQ==,RkxVVFRFUl9WRVJTSU9OPTMuNDcuMg==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZDNiMTRjODc2OQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049YTgwNGIyNjE2NA==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMy4y DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false "PACKAGE_CONFIG=C:\Users\kotko\OneDrive\Рабочий стол\notes_app\.dart_tool\package_config.json" D:/ALL/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KOTKO\ONEDRIVE\РАБОЧИЙ СТОЛ\NOTES_APP\BUILD\WINDOWS\X64\CMAKEFILES\9D6A3CB37A85B3CF28112BBBF71BA62E\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KOTKO\ONEDRIVE\РАБОЧИЙ СТОЛ\NOTES_APP\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+D:\ALL\VS26\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe "-SC:/Users/kotko/OneDrive/Рабочий стол/notes_app/windows" "-BC:/Users/kotko/OneDrive/Рабочий стол/notes_app/build/windows/x64" --check-stamp-file "C:/Users/kotko/OneDrive/Рабочий стол/notes_app/build/windows/x64/flutter/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
